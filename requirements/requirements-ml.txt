@@ -1,0 +1,6 @@
+tensorflow
+transformers
+torch
+numpy
+scipy
+pandas

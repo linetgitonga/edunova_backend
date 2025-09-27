@@ -1,0 +1,30 @@
+django==4.2
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.0
+psycopg2-binary
+redis
+celery
+boto3
+pillow
+pylti1p3
+requests
+django-storages
+whitenoise
+sentry-sdk
+coverage
+locust
+django-cors-headers
+gunicorn
+drf-spectacular
+python-decouple
+celery
+django-celery-beat
+django-celery-results
+django-extensions
+cryptography
+django-requests
+coreapi
+psutil
+dj-database-url==2.1.0  # For parsing Supabase URL
+supabase==2.4.0  # Optional Python client for real-time/auth
+prometheus-client
